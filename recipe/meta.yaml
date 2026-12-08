@@ -7,7 +7,7 @@ package:
 
 build:
   noarch: generic
-  number: 0
+  number: 1
   
 
 requirements:
@@ -21,6 +21,7 @@ test:
     - LockFileSemaphore
   requires:
     - python
+    - openpyxl
 
 about:
   home: https://pypi.org/project/ExcelCSVParseHelper/
