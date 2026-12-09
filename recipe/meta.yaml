@@ -1,5 +1,5 @@
 {% set name = "excelcsvparsehelper-with-locking" %}
-{% set version = "1.2.3" %}
+{% set version = "1.2.4" %}
 
 package:
   name: {{ name }}
@@ -7,12 +7,12 @@ package:
 
 build:
   noarch: generic
-  number: 1
+  number: 0
   
 
 requirements:
   run:
-    - excelcsvparsehelper >=1.2.3
+    - excelcsvparsehelper >=1.2.4
     - lockfilesemaphore >=3.0.2
 
 test:
